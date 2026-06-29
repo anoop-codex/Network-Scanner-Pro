@@ -22,7 +22,7 @@ A professional Python-based network scanning tool built using **python-nmap**. I
 
 ## 📁 Project Structure
 
-```
+```text
 Network-Scanner-Pro/
 │
 ├── exports/
@@ -40,23 +40,24 @@ Network-Scanner-Pro/
 │   ├── udp_scanner.py
 │   └── ui.py
 │
-├── scans/
+├── screenshots/
 ├── banner.py
 ├── history.txt
 ├── main.py
 ├── README.md
+├── LICENSE
 ├── requirements.txt
 └── .gitignore
 ```
 
 ---
 
-## ⚙ Installation
+## ⚙️ Installation
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Network-Scanner-Pro.git
+git clone https://github.com/anoop-codex/Network-Scanner-Pro.git
 ```
 
 Go into the project directory:
@@ -83,18 +84,59 @@ python main.py
 
 ---
 
-## 📸 Screenshots
+# 📸 Screenshots
 
-Screenshots will be added here.
+## Main Menu
 
-- Main Menu
-- Host Discovery
-- TCP Scanner
-- UDP Scanner
-- Service Detection
-- OS Detection
-- Scan History
-- About Page
+![Main Menu](screenshots/main_menu.png)
+
+---
+
+## Host Discovery
+
+![Host Discovery](screenshots/host_discovery.png)
+
+---
+
+## TCP Port Scanner
+
+![TCP Scanner](screenshots/tcp_scanner.png)
+
+---
+
+## UDP Port Scanner
+
+![UDP Scanner](screenshots/udp_scanner.png)
+
+---
+
+## Service Detection
+
+![Service Detection](screenshots/service_detection.png)
+
+---
+
+## Operating System Detection
+
+![OS Detection](screenshots/os_detection.png)
+
+---
+
+## Scan History
+
+![Scan History](screenshots/scan_history.png)
+
+---
+
+## Export Scan
+
+![Export Scan](screenshots/export_scan.png)
+
+---
+
+## About
+
+![About](screenshots/about.png)
 
 ---
 
@@ -107,13 +149,13 @@ Screenshots will be added here.
 
 ---
 
-## 📌 Future Improvements
+## 🚀 Future Improvements
 
 - GUI Version
 - Custom Port Range Scanning
-- Scan Profiles
 - Multi-threaded Scanning
 - PDF Report Generation
+- Vulnerability Scanner Integration
 
 ---
 
